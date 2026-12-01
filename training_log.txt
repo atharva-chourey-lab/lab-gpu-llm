@@ -1,0 +1,18 @@
+corpus_chars=16000 vocab=30 params=57054 d_model=64 heads=4 seq=48 batch=16 steps=450
+step    1  loss 4.2867  running 4.2867  grad_norm 3.17
+step   50  loss 2.2012  running 2.3218  grad_norm 0.57
+step  100  loss 2.1447  running 2.1432  grad_norm 0.65
+step  150  loss 2.0685  running 2.0398  grad_norm 0.63
+step  200  loss 1.8916  running 1.8887  grad_norm 0.81
+step  250  loss 1.6130  running 1.7183  grad_norm 0.93
+step  300  loss 1.4408  running 1.5248  grad_norm 1.30
+step  350  loss 1.4180  running 1.3969  grad_norm 1.00
+step  400  loss 1.3146  running 1.3285  grad_norm 1.11
+step  450  loss 1.2934  running 1.2857  grad_norm 1.05
+train_seconds=229.5
+kernel launches : 179550
+systolic cycles : 1,086,105,600
+MACs            : 59,321,548,800
+FLOPs (2/MAC)   : 118,643,097,600
+SRAM reads      : 1,261,094,400 elements
+SRAM writes     : 630,547,200 elements
